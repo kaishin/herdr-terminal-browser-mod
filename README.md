@@ -135,3 +135,7 @@ scripts/install.py                install / update / remove
 tests/                            node and shell tests
 docs/                             findings and screenshots
 ```
+
+## License
+
+[MIT](LICENSE).
