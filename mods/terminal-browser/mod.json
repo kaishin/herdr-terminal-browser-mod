@@ -1,0 +1,13 @@
+{
+  "place": "none",
+  "title": "Browser",
+  "overlay": { "kind": "dialog", "width": 520 },
+  "palette": [
+    {
+      "title": "Open URL in browser pane",
+      "command": "mod.open",
+      "args": { "name": "terminal-browser" },
+      "words": "terminal-browser web browser url localhost dev server preview page"
+    }
+  ]
+}
